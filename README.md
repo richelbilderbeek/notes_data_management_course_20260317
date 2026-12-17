@@ -1,5 +1,7 @@
 # notes_data_management_course_20260317
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/notes_data_management_course_20260317/).
+
 - Course homepage: https://uppsala.instructure.com/courses/116648
 - Date: March 17-19, 2026
 - Location: Room C6:323a, Biomedicinsk Centrum (BMC) Entrance A11,
